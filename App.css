@@ -1,0 +1,28 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+input{
+  display:inline-block;
+  
+}
+.hero2{
+  display:flex;
+  gap:34px;
+  margin-top:34px;
+  margin-left:144px;
+}
+.hero3{
+  display:flex;
+  gap:34px;
+  margin-top:34px;
+  margin-left:144px;
+}
+.align{
+  display:flex;
+}
+header{
+  background-color: aquamarine;
+}
+
